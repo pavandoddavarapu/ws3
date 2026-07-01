@@ -1,0 +1,19 @@
+{
+  "name": "expressjs-api-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "build:frontend": "node scripts/build-and-copy.js",
+    "setup-and-start": "npm run build:frontend && node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^2.0.6"
+  }
+}
